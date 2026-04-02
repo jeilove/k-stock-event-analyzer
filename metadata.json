@@ -1,0 +1,5 @@
+{
+  "name": "K-Stock Event Analyzer",
+  "description": "An AI-powered tool to analyze the impact of significant corporate and market events on South Korean stocks, identifying overreactions and short-to-medium term price correlations.",
+  "requestFramePermissions": []
+}
